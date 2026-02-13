@@ -1,0 +1,22 @@
+ACKNOWLEDGEMENT & Disclaimer
+
+This distribution is based on the following open-source projects. We would like to express our deep gratitude to the original authors and contributors.
+
+- libraqm (https://github.com/HOST-Oman/libraqm)
+- FreeType (https://www.freetype.org/)
+- HarfBuzz (https://harfbuzz.github.io/)
+- FriBidi (https://github.com/fribidi/fribidi)
+
+Disclaimer:
+This binary was built by volunteers. Please note that we cannot be held responsible for any damages that may arise from its use. Please refer to the NOTICE file for the licenses of each library.
+
+=====
+
+謝辞および免責事項
+
+本配布物は、以下のオープンソースプロジェクトに基づいています。原作者および貢献者の皆様に深く感謝いたします。
+
+（プロジェクトリストは上記英文と同様）
+
+免責事項：
+本バイナリは有志によってビルドされたものです。使用に伴ういかなる損害についても責任を負いかねますので、あらかじめご了承ください。各ライブラリのライセンスについては NOTICE ファイルをご確認ください。

@@ -1,0 +1,21 @@
+NOTICE
+
+This distribution contains binaries built from the following open-source projects:
+
+1. libraqm
+   License: MIT
+   Project: https://github.com/HOST-Oman/libraqm
+
+2. FreeType
+   License: FreeType License / GPLv2
+   Project: https://www.freetype.org/
+
+3. HarfBuzz (including harfbuzz.dll and harfbuzz-subset.dll)
+   License: Old MIT License
+   Project: https://harfbuzz.github.io/
+
+4. FriBidi (fribidi-0.dll)
+   License: GNU Lesser General Public License (LGPL)
+   Project: https://github.com/fribidi/fribidi
+
+These binaries were linked and provided for convenience to Windows users of the Pillow library.
